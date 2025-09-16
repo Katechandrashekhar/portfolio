@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chandrashekhar Kate | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Poppins", sans-serif; }
+    body { background: linear-gradient(135deg, #f0f4ff, #e0e7ff); color: #333; line-height: 1.6; }
+
+    /* Header */
+    header { 
+      background: rgba(255, 255, 255, 0.9); 
+      backdrop-filter: blur(10px); 
+      box-shadow: 0 4px 20px rgba(0,0,0,0.05); 
+      padding: 20px 50px; 
+      display: flex; 
+      justify-content: space-between; 
+      align-items: center; 
+      position: sticky; 
+      top: 0; 
+      z-index: 10; 
+    }
+    header .logo { display: flex; align-items: center; gap: 15px; }
+    header img { width: 55px; height: 55px; border-radius: 50%; object-fit: cover; border: 3px solid #6366f1; }
+    header h1 { font-size: 22px; font-weight: 700; color: #4f46e5; }
+    nav a { margin-left: 25px; text-decoration: none; color: #333; font-weight: 500; transition: color .3s; }
+    nav a:hover { color: #6366f1; }
+
+    section { max-width: 1100px; margin: auto; padding: 80px 20px; }
+    h2 { font-size: 34px; font-weight: 700; margin-bottom: 20px; color: #111; }
+    h3 { font-size: 22px; margin-bottom: 10px; color: #4f46e5; }
+    p { margin-bottom: 15px; }
+
+    /* Hero */
+    #hero { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 50px; }
+    #hero img { width: 300px; height: 300px; border-radius: 20px; box-shadow: 0 10px 30px rgba(99,102,241,0.3); object-fit: cover; }
+    #hero .intro h2 { font-size: 42px; line-height: 1.2; }
+    #hero .intro span { color: #6366f1; }
+    .btn { display: inline-block; padding: 12px 25px; border-radius: 10px; font-size: 14px; font-weight: 600; text-decoration: none; transition: all .3s; }
+    .btn-outline { border: 2px solid #4f46e5; color: #4f46e5; margin-right: 10px; }
+    .btn-outline:hover { background: #4f46e5; color: #fff; }
+    .btn-primary { background: #6366f1; color: #fff; }
+    .btn-primary:hover { background: #4f46e5; }
+
+    /* Cards */
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; margin-top: 25px; }
+    .card { 
+      background: linear-gradient(145deg, #ffffff, #f0f0ff);
+      padding: 25px; 
+      border-radius: 20px; 
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08); 
+      transition: transform .3s, box-shadow .3s; 
+      perspective: 1000px; 
+    }
+    .card:hover { 
+      transform: rotateY(10deg) rotateX(5deg) scale(1.02); 
+      box-shadow: 0 15px 30px rgba(99,102,241,0.3); 
+    }
+
+    /* Skills */
+    .skills-list { list-style: none; margin-top: 10px; }
+    .skills-list li { 
+      margin-bottom: 8px; 
+      font-size: 15px; 
+      color: #444; 
+      position: relative; 
+      padding-left: 20px; 
+    }
+    .skills-list li::before { 
+      content: "⚡"; 
+      position: absolute; 
+      left: 0; 
+      color: #6366f1; 
+    }
+
+    /* Contact */
+    .contact-box { 
+      background: #fff; 
+      padding: 25px; 
+      border-radius: 20px; 
+      box-shadow: 0 6px 16px rgba(0,0,0,0.1); 
+    }
+    .contact-form input, .contact-form textarea { 
+      width: 100%; 
+      padding: 12px; 
+      margin-bottom: 15px; 
+      border-radius: 10px; 
+      border: 1px solid #ddd; 
+      font-size: 14px; 
+    }
+    .contact-form button { 
+      padding: 12px 20px; 
+      border: none; 
+      border-radius: 10px; 
+      background: #6366f1; 
+      color: #fff; 
+      font-size: 15px; 
+      cursor: pointer; 
+      transition: 0.3s; 
+    }
+    .contact-form button:hover { background: #4f46e5; }
+
+    footer { 
+      background: #fff; 
+      padding: 20px; 
+      text-align: center; 
+      font-size: 14px; 
+      color: #666; 
+      margin-top: 60px; 
+      box-shadow: 0 -2px 10px rgba(0,0,0,0.05); 
+    }
+    footer span { color: #6366f1; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <img src="ck pofile.jpg" alt="Avatar">
+      <h1>Chandrashekhar Kate</h1>
+    </div>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero">
+    <div class="intro">
+      <h2>Hello, I am <br><span>Chandrashekhar</span></h2>
+      <p>A passionate Full Stack Developer who loves building scalable, efficient, and user-friendly applications.</p>
+      <a href="#" class="btn btn-outline">Resume</a>
+      <a href="mailto:chandrashekharkate21@gmail.com" class="btn btn-primary">Contact Me</a>
+    </div>
+    <div>
+      <img src="ck pofile.jpg" alt="Profile Picture">
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+ </div>   <h2>Skills</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Frontend</h3>
+        <ul class="skills-list">
+          <li>React.js</li>
+          <li>Next.js</li>
+          <li>Tailwind</li>
+          <li>HTML, CSS, JavaScript</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Backend</h3>
+        <ul class="skills-list">
+          <li>Node.js</li>
+          <li>Python</li>
+          <li>MySQL</li>
+          <li>MongoDB</li>
+          <li>Firebase</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>ML & Tools</h3>
+        <ul class="skills-list">
+          <li>Numpy, Pandas, TensorFlow</li>
+          <li>Git, GitHub, VS Code</li>
+          <li>Vercel, Netlify</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience">
+    <h2>Professional Journey</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Intern at IANT</h3>
+        <p>Worked on Python, Java, Android projects and AI automation tools.</p>
+      </div>
+      <div class="card">
+        <h3>IOT club Technical </h3>
+        <p>Led a 50-member team, managed budgets, events, and digital systems.</p>
+      </div>
+      <div class="card">
+        <h3>Creative Coordinator</h3>
+        <p>Handled branding and design, mentored students in Adobe Suite.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>TaleCademy</h3>
+        <p>Interactive storytelling platform with AI.</p>
+        <p><small>Next.js · Firebase · Cloudinary · AI</small></p>
+        <a href="#">View Project</a>
+      </div>
+      <div class="card">
+        <h3>Mailme</h3>
+        <p>Short link service with analytics.</p>
+        <p><small>Node.js · Firebase · Tailwind</small></p>
+        <a href="#">View Project</a>
+      </div>
+      <div class="card">
+        <h3>Live Code Editor</h3>
+        <p>Realtime editor for HTML/CSS/JS with AI assist.</p>
+        <p><small>jQuery · Firebase · Tailwind</small></p>
+        <a href="#">View Project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <div class="cards">
+      <div class="contact-box">
+        <p><strong>Email:</strong> Chandrashekharkate21@gmail.com</p>
+        <p><strong>Phone:</strong> +91 9e309240647</p>
+        <p><strong>Location:</strong> Pune, Maharashtra, India</p>
+      </div>
+      <div class="contact-box">
+        <form class="contact-form">
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email" required>
+          <textarea rows="5" placeholder="Your Message" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Chandrashekhar Kate. All rights reserved. Made with <span>❤</span>.</p> 
+  </footer>
+
+</body>
+</html>
